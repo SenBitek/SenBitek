@@ -24,9 +24,13 @@ Układam `src/` tak, żeby od razu było wiadomo, gdzie szukać obsługi komend,
 
 ### Jakość wykonania
 
-W lobby sprawdzam nawet to, czy menu reaguje na **pierwsze kliknięcie** tuż po zniknięciu animacji ładowania. Wystarczy sekunda opóźnienia, żeby gracz pomyślał, że przycisk nie działa.
+W każdym projekcie dbam o szczegóły, od układu przycisków po sposób, w jaki dzielę kod na klasy.
 
-Testuję też, jak plugin zachowuje się po zmianie ustawień i co się dzieje, gdy w konfiguracji brakuje wpisu. W logach podaję, która operacja się nie powiodła i dlaczego.
+W **lobby Minecrafta** grupuję powiązane przyciski i pilnuję, żeby opcja powrotu była zawsze w tym samym miejscu. Gracz, który pierwszy raz wchodzi na serwer, powinien od razu wiedzieć, jak wybrać tryb i wrócić do głównego menu.
+
+W **botach na Discorda** dbam o to, żeby każda klasa miała konkretne zadanie. Osobno obsługuję komendy, kliknięcia przycisków i zapis danych. Dzięki temu mogę zmienić działanie jednej komendy bez przebudowy całego bota.
+
+W **panelach administracyjnych** pilnuję, żeby po zapisaniu zmian było jasne, czy operacja się udała. Jeśli któreś pole wymaga poprawy, wyświetlam wskazówkę tuż obok niego.
 
 Podczas przeglądu kodu pytam AI o przypadki, które mogłem pominąć. Proponowane poprawki sam sprawdzam w projekcie.
 
