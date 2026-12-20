@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/focus.jpg" width="100%" alt="SenBitek — Deep work. Don’t stop. A falling figure reflected in an eye.">
+  <img src="./assets/star.jpg" width="100%" alt="SenBitek — Deep work. Don’t stop. Postać w garniturze z białą gwiazdą zamiast twarzy.">
 </p>
 
 <p align="center">
