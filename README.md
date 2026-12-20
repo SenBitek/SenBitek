@@ -6,23 +6,11 @@
   <strong>Michał Kubisiak</strong> &nbsp; / &nbsp; Software Developer
 </p>
 
-Tworzę **pluginy do Minecrafta, boty na Discorda i panele administracyjne**. Integruję je ze sobą. Gdy gracz wchodzi na serwer, jego status zmienia się w panelu, a licznik graczy na Discordzie aktualizuje się automatycznie.
+Od dziecka interesuję się programowaniem. Kiedy grałem w Minecrafta, ciekawiło mnie, co dzieje się po stronie serwera, gdy wpisuję komendę. Dziś sam tworzę **pluginy do Minecrafta, boty na Discorda i panele administracyjne**. Uczę się samodzielnie, a najwięcej daje mi testowanie własnych pomysłów w praktyce. Dbam o jakość kodu, od czytelnych nazw metod po przejrzystą strukturę `src/`. Równie dużo uwagi poświęcam detalom, które łatwo przeoczyć. Sprawdzam choćby, czy menu w lobby reaguje na pierwsze kliknięcie tuż po zakończeniu animacji ładowania.
 
 <p align="center">
   <img src="./assets/stack.svg" width="100%" alt="Pracuję z Javą, TypeScriptem, JavaScriptem, Pythonem, HTML, CSS i Node.js. Korzystam z baz MySQL i MongoDB oraz z IntelliJ IDEA i VS Code.">
 </p>
-
-### Organizacja kodu
-
-Układam `src/` tak, żeby od razu było wiadomo, gdzie szukać obsługi komend, logiki pluginu i zapytań do bazy. Pilnuję spójnego formatowania i nazywam metody tak, żeby już po nazwie było jasne, co robią.
-
-### Jakość wykonania
-
-W lobby sprawdzam nawet to, czy menu reaguje na **pierwsze kliknięcie** tuż po zniknięciu animacji ładowania. Wystarczy sekunda opóźnienia, żeby gracz pomyślał, że przycisk nie działa.
-
-Testuję też, jak plugin zachowuje się po zmianie ustawień i co się dzieje, gdy w konfiguracji brakuje wpisu. W logach podaję, która operacja się nie powiodła i dlaczego.
-
-Podczas przeglądu kodu pytam AI o przypadki, które mogłem pominąć. Proponowane poprawki sam sprawdzam w projekcie.
 
 <p align="center">
   <a href="mailto:47maziak@gmail.com">Email ↗</a> &nbsp; · &nbsp;
