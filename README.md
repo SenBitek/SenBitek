@@ -1,30 +1,28 @@
 <p align="center">
-  <img src="./assets/star.jpg" width="100%" alt="SenBitek — Deep work. Don’t stop. Postać w garniturze z białą gwiazdą zamiast twarzy.">
+  <img src="./assets/star.jpg" width="100%" alt="SenBitek. Deep work. Don’t stop. Postać w garniturze z białą gwiazdą zamiast twarzy.">
 </p>
 
 <p align="center">
   <strong>Michał Kubisiak</strong> &nbsp; / &nbsp; Software Developer
 </p>
 
-Tworzę **pluginy do Minecrafta, boty na Discorda i webowe panele administracyjne**. Łączę je tak, żeby jedno zdarzenie na serwerze, np. dołączenie gracza, aktualizowało dane w panelu i licznik na Discordzie.
+Tworzę **pluginy do Minecrafta, boty na Discorda i panele administracyjne**. Integruję je ze sobą. Gdy gracz wchodzi na serwer, jego status zmienia się w panelu, a licznik graczy na Discordzie aktualizuje się automatycznie.
 
 <p align="center">
-  <img src="./assets/stack.svg" width="100%" alt="Języki — Java, TypeScript, JavaScript, Python. Web i środowisko uruchomieniowe — HTML, CSS, Node.js. Bazy danych — MySQL, MongoDB. Edytory — IntelliJ IDEA, VS Code.">
+  <img src="./assets/stack.svg" width="100%" alt="Pracuję z Javą, TypeScriptem, JavaScriptem, Pythonem, HTML, CSS i Node.js. Korzystam z baz MySQL i MongoDB oraz z IntelliJ IDEA i VS Code.">
 </p>
 
 ### Organizacja kodu
 
-Dbam o to, żeby już po strukturze `src/` było widać, gdzie szukać konkretnej funkcji. Oddzielam obsługę komend i zdarzeń od logiki aplikacji oraz dostępu do danych. Pilnuję spójnej składni, formatowania i nazw, które wyjaśniają, za co odpowiada dana metoda.
+Układam `src/` tak, żeby od razu było wiadomo, gdzie szukać obsługi komend, logiki pluginu i zapytań do bazy. Pilnuję spójnego formatowania i nazywam metody tak, żeby już po nazwie było jasne, co robią.
 
 ### Jakość wykonania
 
-Zwracam uwagę na szczegóły, które łatwo przeoczyć, gdy wszystko działa zgodnie z planem.
+W lobby sprawdzam nawet to, czy menu reaguje na **pierwsze kliknięcie** tuż po zniknięciu animacji ładowania. Wystarczy sekunda opóźnienia, żeby gracz pomyślał, że przycisk nie działa.
 
-- **Interfejs** — jeśli animacja ładowania znika, menu ma reagować już na pierwsze kliknięcie.
-- **Konfiguracja** — sprawdzam, czy każda opcja faktycznie wpływa na działanie pluginu i co się stanie, gdy zabraknie jej w pliku.
-- **Logi** — zależy mi, żeby po błędzie od razu było wiadomo, która operacja się nie powiodła i gdzie szukać przyczyny.
+Testuję też, jak plugin zachowuje się po zmianie ustawień i co się dzieje, gdy w konfiguracji brakuje wpisu. W logach podaję, która operacja się nie powiodła i dlaczego.
 
-Przy przeglądzie kodu korzystam z AI jako drugiej pary oczu. Szukam w ten sposób pominiętych przypadków brzegowych, a proponowane poprawki sam weryfikuję w projekcie.
+Podczas przeglądu kodu pytam AI o przypadki, które mogłem pominąć. Proponowane poprawki sam sprawdzam w projekcie.
 
 <p align="center">
   <a href="mailto:47maziak@gmail.com">Email ↗</a> &nbsp; · &nbsp;
