@@ -6,32 +6,25 @@
   <strong>Michał Kubisiak</strong> &nbsp; / &nbsp; Software Developer
 </p>
 
-<p align="center">
-  <em>Jako dziecko chciałem zrozumieć, jak działa świat.<br>
-  Dziś coraz częściej zastanawiam się, co sam mogę do niego dodać.</em>
-</p>
-
-### 01 / Po drugiej stronie ekranu
-
-W Minecrafcie potrafiłem zostać w lobby dłużej niż reszta. Inni gracze byli już na kolejnym serwerze, a mnie wciąż ciekawiło, co dzieje się w tej krótkiej chwili między kliknięciem w menu a pojawieniem się w innym świecie.
-
-Właśnie tak zaczęła się moja przygoda z programowaniem. Z czasem pytanie **„Jak to działa?”** zaczęło ustępować miejsca kolejnemu — **„Jak zrobiłbym to po swojemu?”**
-
-### 02 / Od pomysłu do pierwszego gracza
-
-Dziś tworzę pluginy do Minecrafta, boty na Discorda i panele administracyjne. Najbardziej lubię moment, w którym te trzy części zaczynają ze sobą współpracować. Gracz dołącza do gry, na Discordzie zmienia się licznik, a administracja widzi w panelu, co dzieje się na serwerze.
-
-Uczę się sam. Kiedy w kolejnej wersji Minecrafta pojawia się coś, co mnie zaciekawi, buduję mały prototyp. Najwięcej uczę się wtedy, gdy oddaję go komuś do sprawdzenia. Ja znam każdą ścieżkę w menu. Pierwszy gracz zwykle znajduje jeszcze jedną.
-
-### 03 / Druga para oczu
-
-W pracy nad kodem AI jest dla mnie trochę jak starszy brat. Mogę pokazać mu niedokończony pomysł, poprosić, żeby znalazł w nim słaby punkt, a potem przez pół wieczoru spierać się o lepsze rozwiązanie.
-
-Najbardziej cenię te rozmowy, po których zauważam coś, co wcześniej umykało mi we własnym kodzie. Zanim włączę pomysł do projektu, sprawdzam go w praktyce. **Chcę umieć wyjaśnić, dlaczego wybrałem właśnie to rozwiązanie**, zwłaszcza gdy za kilka miesięcy sam będę musiał je zmienić.
+Tworzę **pluginy do Minecrafta, boty na Discorda i webowe panele administracyjne**. Łączę je tak, żeby jedno zdarzenie na serwerze, np. dołączenie gracza, aktualizowało dane w panelu i licznik na Discordzie.
 
 <p align="center">
-  <img src="./assets/stack.svg" width="100%" alt="Languages — Java, JavaScript. Databases — MySQL, MongoDB. Editors — IntelliJ IDEA, VS Code.">
+  <img src="./assets/stack.svg" width="100%" alt="Języki — Java, TypeScript, JavaScript, Python. Web i środowisko uruchomieniowe — HTML, CSS, Node.js. Bazy danych — MySQL, MongoDB. Edytory — IntelliJ IDEA, VS Code.">
 </p>
+
+### Organizacja kodu
+
+Dbam o to, żeby już po strukturze `src/` było widać, gdzie szukać konkretnej funkcji. Oddzielam obsługę komend i zdarzeń od logiki aplikacji oraz dostępu do danych. Pilnuję spójnej składni, formatowania i nazw, które wyjaśniają, za co odpowiada dana metoda.
+
+### Jakość wykonania
+
+Zwracam uwagę na szczegóły, które łatwo przeoczyć, gdy wszystko działa zgodnie z planem.
+
+- **Interfejs** — jeśli animacja ładowania znika, menu ma reagować już na pierwsze kliknięcie.
+- **Konfiguracja** — sprawdzam, czy każda opcja faktycznie wpływa na działanie pluginu i co się stanie, gdy zabraknie jej w pliku.
+- **Logi** — zależy mi, żeby po błędzie od razu było wiadomo, która operacja się nie powiodła i gdzie szukać przyczyny.
+
+Przy przeglądzie kodu korzystam z AI jako drugiej pary oczu. Szukam w ten sposób pominiętych przypadków brzegowych, a proponowane poprawki sam weryfikuję w projekcie.
 
 <p align="center">
   <a href="mailto:47maziak@gmail.com">Email ↗</a> &nbsp; · &nbsp;
