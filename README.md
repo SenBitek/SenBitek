@@ -6,23 +6,28 @@
   <strong>Michał Kubisiak</strong> &nbsp; / &nbsp; Software Developer
 </p>
 
-### Siema, tu SenBitek 👋
+<p align="center">
+  <em>Jako dziecko chciałem zrozumieć, jak działa świat.<br>
+  Dziś coraz częściej zastanawiam się, co sam mogę do niego dodać.</em>
+</p>
 
-Mam na imię Michał. Od dzieciaka interesowało mnie kodowanie i zawsze zaczynało się od jednego pytania. **„Ej, a jak to właściwie działa?”**
+### 01 / Po drugiej stronie ekranu
 
-W Minecrafcie ktoś wpisuje komendę, otwiera mu się menu i po chwili jest już na innym serwerze. A ja dalej stoję w lobby i rozkminiam, jak oni to zrobili. 😅
+W Minecrafcie potrafiłem zostać w lobby dłużej niż reszta. Inni gracze byli już na kolejnym serwerze, a mnie wciąż ciekawiło, co dzieje się w tej krótkiej chwili między kliknięciem w menu a pojawieniem się w innym świecie.
 
-### Co teraz dłubię?
+Właśnie tak zaczęła się moja przygoda z programowaniem. Z czasem pytanie **„Jak to działa?”** zaczęło ustępować miejsca kolejnemu — **„Jak zrobiłbym to po swojemu?”**
 
-Piszę pluginy do Minecrafta, robię boty na Discorda i panele webowe. Najwięcej frajdy mam, kiedy udaje mi się to wszystko połączyć. Gracz wchodzi na serwer, licznik na Discordzie się zmienia, a administracja widzi w panelu, co się dzieje.
+### 02 / Od pomysłu do pierwszego gracza
 
-Uczę się sam, najczęściej przy okazji czegoś, co akurat chcę zbudować. Jak w Minecrafcie pojawia się coś nowego, lubię sprawdzić, co da się z tym zrobić po swojemu. Czasem kończy się na małym teście, a czasem z „wejdę tylko na pięć minut” robi się kolejny projekt.
+Dziś tworzę pluginy do Minecrafta, boty na Discorda i panele administracyjne. Najbardziej lubię moment, w którym te trzy części zaczynają ze sobą współpracować. Gracz dołącza do gry, na Discordzie zmienia się licznik, a administracja widzi w panelu, co dzieje się na serwerze.
 
-### Ja, AI i ten jeden bug
+Uczę się sam. Kiedy w kolejnej wersji Minecrafta pojawia się coś, co mnie zaciekawi, buduję mały prototyp. Najwięcej uczę się wtedy, gdy oddaję go komuś do sprawdzenia. Ja znam każdą ścieżkę w menu. Pierwszy gracz zwykle znajduje jeszcze jedną.
 
-AI to dla mnie trochę taki starszy brat, z którym można usiąść do kodu o drugiej w nocy. Najbardziej doceniam to, że potrafi zauważyć coś, co ja po godzinie patrzenia w ten sam fragment kompletnie pomijam.
+### 03 / Druga para oczu
 
-Lubię podrzucić mu swój pomysł i zapytać, gdzie może się wysypać. Potem odpalam projekt, sprawdzam, co faktycznie działa, i dopytuję, aż rozumiem dlaczego. Zresztą czasem to ja muszę mu przypomnieć, że **ta metoda w mojej wersji Minecrafta nie istnieje**. 😉
+W pracy nad kodem AI jest dla mnie trochę jak starszy brat. Mogę pokazać mu niedokończony pomysł, poprosić, żeby znalazł w nim słaby punkt, a potem przez pół wieczoru spierać się o lepsze rozwiązanie.
+
+Najbardziej cenię te rozmowy, po których zauważam coś, co wcześniej umykało mi we własnym kodzie. Zanim włączę pomysł do projektu, sprawdzam go w praktyce. **Chcę umieć wyjaśnić, dlaczego wybrałem właśnie to rozwiązanie**, zwłaszcza gdy za kilka miesięcy sam będę musiał je zmienić.
 
 <p align="center">
   <img src="./assets/stack.svg" width="100%" alt="Languages — Java, JavaScript. Databases — MySQL, MongoDB. Editors — IntelliJ IDEA, VS Code.">
