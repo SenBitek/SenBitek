@@ -24,15 +24,7 @@ Układam `src/` tak, żeby od razu było wiadomo, gdzie szukać obsługi komend,
 
 ### Jakość wykonania
 
-W każdym projekcie dbam o szczegóły, od układu przycisków po sposób, w jaki dzielę kod na klasy.
-
-W **lobby Minecrafta** grupuję powiązane przyciski i pilnuję, żeby opcja powrotu była zawsze w tym samym miejscu. Gracz, który pierwszy raz wchodzi na serwer, powinien od razu wiedzieć, jak wybrać tryb i wrócić do głównego menu.
-
-W **botach na Discorda** dbam o to, żeby każda klasa miała konkretne zadanie. Osobno obsługuję komendy, kliknięcia przycisków i zapis danych. Dzięki temu mogę zmienić działanie jednej komendy bez przebudowy całego bota.
-
-W **panelach administracyjnych** pilnuję, żeby po zapisaniu zmian było jasne, czy operacja się udała. Jeśli któreś pole wymaga poprawy, wyświetlam wskazówkę tuż obok niego.
-
-Podczas przeglądu kodu pytam AI o przypadki, które mogłem pominąć. Proponowane poprawki sam sprawdzam w projekcie.
+Dbam o to, żeby w moich projektach łatwo było się odnaleźć, niezależnie od tego, czy ktoś pierwszy raz otwiera menu, czy po kilku miesiącach wraca do kodu. Dlatego równie dużo uwagi poświęcam układowi przycisków w lobby Minecrafta i treści komunikatów w panelu administracyjnym, co podziałowi zadań między klasy w botach na Discorda. Chcę, żeby znalezienie klasy obsługującej konkretną komendę było równie proste jak znalezienie przycisku powrotu w menu. Przy przeglądzie kodu korzystam z AI, żeby wychwycić przypadki, które mogłem przeoczyć, a proponowane poprawki sprawdzam sam.
 
 <p align="center">
   <a href="mailto:47maziak@gmail.com">Email ↗</a> &nbsp; · &nbsp;
